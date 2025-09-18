@@ -22,7 +22,7 @@ This project demonstrates advanced Hibernate and JPA mapping techniques using Sp
 - Spring Boot
 - Hibernate / JPA
 - Maven
-- H2 / MySQL (configurable)
+- H2 Database
 
 ## Theory
 
